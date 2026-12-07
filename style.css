@@ -34,7 +34,13 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-bottom: 55px;
+    min-height: 64px;
+    margin-bottom: 45px;
+    padding: 12px 18px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid #e9eaf2;
+    border-radius: 14px;
+    box-shadow: 0 8px 24px rgba(34, 36, 75, 0.03);
 }
 
 .logo {
@@ -51,6 +57,8 @@ button {
 .date {
     color: #85899b;
     font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
 }
 
 /* Welcome */
@@ -356,8 +364,13 @@ button {
 .footer {
     display: flex;
     justify-content: space-between;
+    align-items: center;
     gap: 15px;
-    margin-top: 30px;
+    margin-top: 24px;
+    padding: 18px 20px;
+    background: rgba(255, 255, 255, 0.65);
+    border: 1px solid #e9eaf2;
+    border-radius: 14px;
     color: #999caf;
     font-size: 11px;
 }
@@ -369,7 +382,20 @@ button {
     }
 
     .header {
-        margin-bottom: 40px;
+        min-height: 58px;
+        margin-bottom: 32px;
+        padding: 10px 12px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .date {
+        max-width: 150px;
+        text-align: right;
+        font-size: 11px;
+        line-height: 1.4;
     }
 
     .summary {
@@ -424,7 +450,13 @@ button {
     }
 
     .footer {
-        flex-direction: column;
+        align-items: center;
+        flex-direction: row;
+        padding: 16px 12px;
+    }
+
+    .footer p,
+    .footer span {
         text-align: center;
     }
 }
