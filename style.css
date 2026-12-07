@@ -8,7 +8,11 @@
 
 body {
     font-family: 'Inter', sans-serif;
-    background: #f4f5fb;
+    background:
+        radial-gradient(circle at 12% 10%, rgba(108, 99, 232, 0.16), transparent 28%),
+        radial-gradient(circle at 88% 82%, rgba(139, 92, 246, 0.12), transparent 30%),
+        linear-gradient(135deg, #f7f8ff 0%, #eef1ff 48%, #f8f5ff 100%);
+    background-attachment: fixed;
     color: #20243a;
     min-height: 100vh;
     padding: 40px 20px;
